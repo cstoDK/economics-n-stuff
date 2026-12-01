@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-01",
+  "mode": "daily",
+  "approved": true,
+  "facebook_text": "EU VIL LUKKE CO₂-SMUTHUL FOR 417 FORARBEJDEDE VARER\n\nEU-Rådet og Europa-Parlamentet har indgået en foreløbig politisk aftale om at udvide CO₂-grænsetolden, CBAM, til 417 forarbejdede varekategorier fra 1. januar 2028. Aftalen blev offentliggjort 1. december. Den skal stadig godkendes og vedtages formelt af begge institutioner.\n\nDet centrale er, hvor i værdikæden klimaregningen lander. CBAM omfatter i dag især råvarer og mindre forarbejdede materialer. Hvis en producent uden for EU kan bearbejde stål eller aluminium lidt mere og dermed sælge en vare uden tilsvarende CO₂-omkostning, kan produktionen flytte ud af EU uden at verdens udledning falder.\n\nAftalen skal begrænse den mulighed. Flere varer med et betydeligt indhold af stål og aluminium skal omfattes, så mindre forarbejdning eller samling ikke bliver en vej uden om ordningen. Derudover får Kommissionen stærkere muligheder for at bekæmpe omgåelse.\n\nFor markedet for europæiske industriaktier er mekanismen konkret: Når konkurrerende import møder en mere sammenlignelig CO₂-regning, kan det forbedre europæiske producenters mulighed for at fastholde priser og indtjening. Omvendt kan virksomheder, som bruger de omfattede importerede komponenter, få højere omkostninger. Effekten afhænger af leverandørernes udledninger, de endelige regler og muligheden for at sende regningen videre til kunderne.\n\nTesen er derfor, at aftalen kan ændre den relative værdiansættelse inden for industrien. En producent, der konkurrerer med CO₂-tung import, og en virksomhed, der køber den samme import som input, har ikke nødvendigvis samme interesse. Det er en analyse af fremtidige indtjeningsvilkår, ikke dokumentation for en kursreaktion i dag.\n\nDer er også en indbygget modvægt. Aftalen åbner mulighed for midlertidige undtagelser ved alvorlige, uforudsete forhold med stor skade på EU's indre marked og ved vedvarende prisstigninger i EU. Beskyttelsen af producenterne er dermed ikke ubetinget.\n\nDen fulde juridiske tekst og vareliste er endnu ikke offentliggjort i færdig form. Netop varelisten bliver afgørende for at skelne mellem selskaber, der kan få bedre konkurrencevilkår, og selskaber, der risikerer dyrere indkøb. Først derefter kan konsekvenserne for de enkelte virksomheders marginer vurderes mere præcist.\n\nArkivfoto: Stålværkets anlæg til iltbaseret stålproduktion i Scunthorpe, marts 2014.",
+  "sources": [
+    {
+      "headline": "EU-Rådets foreløbige aftale om styrket CBAM",
+      "urls": [
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/"
+      ],
+      "event_date": "2026-12-01",
+      "source_date": "2026-12-01",
+      "core_fact": "Rådet offentliggjorde 1. december en foreløbig aftale med Parlamentet om 417 forarbejdede varer fra 1. januar 2028, stærkere regler mod omgåelse og mulighed for midlertidige undtagelser. Formel vedtagelse udestår.",
+      "evidence": {
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/",
+        "verified": true,
+        "checked_at": "2026-12-01T14:31:16+01:00",
+        "excerpt": "The provisional agreement must now be endorsed and formally adopted by both institutions.",
+        "supported_claims": [
+          "Aftalen er foreløbig og endnu ikke formelt vedtaget.",
+          "Udvidelsen omfatter 417 forarbejdede varer fra 1. januar 2028.",
+          "CBAM dækker især råvarer; mindre forarbejdning kan bruges til omgåelse, særligt for stål og aluminium.",
+          "Kommissionens muligheder for at bekæmpe omgåelse styrkes.",
+          "Midlertidige undtagelser kan komme på tale ved alvorlige uforudsete forhold og vedvarende prisstigninger.",
+          "Fuld juridisk tekst og vareliste offentliggøres efter teknisk færdiggørelse."
+        ]
+      }
+    },
+    {
+      "headline": "Kommissionen bekræfter politisk aftale om CBAM",
+      "urls": [
+        "https://taxation-customs.ec.europa.eu/news_en",
+        "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2634"
+      ],
+      "event_date": "2026-11-30",
+      "source_date": "2026-12-01",
+      "core_fact": "Kommissionens nyhedsoversigt dateret 1. december bekræfter, at Parlamentet og Rådet nåede politisk enighed natten før. Den direkte meddelelse bekræfter 417 varekoder og 1. januar 2028.",
+      "evidence": {
+        "url": "https://taxation-customs.ec.europa.eu/news_en",
+        "verified": true,
+        "checked_at": "2026-12-01T14:31:16+01:00",
+        "excerpt": "The European Commission welcomes the political agreement reached last night between the European Parliament and the Council",
+        "supported_claims": [
+          "Kommissionen offentliggjorde 1. december en bekræftelse af den politiske aftale mellem Parlamentet og Rådet.",
+          "Aftalen blev ifølge Kommissionen nået natten før offentliggørelsen.",
+          "Kommissionens tilknyttede fulde meddelelse bekræfter 417 varekoder, start 1. januar 2028 og udestående formel vedtagelse."
+        ]
+      }
+    }
+  ],
+  "verification": {
+    "status": "passed",
+    "method": "independent_source_review",
+    "reviewed_text": "EU VIL LUKKE CO₂-SMUTHUL FOR 417 FORARBEJDEDE VARER\n\nEU-Rådet og Europa-Parlamentet har indgået en foreløbig politisk aftale om at udvide CO₂-grænsetolden, CBAM, til 417 forarbejdede varekategorier fra 1. januar 2028. Aftalen blev offentliggjort 1. december. Den skal stadig godkendes og vedtages formelt af begge institutioner.\n\nDet centrale er, hvor i værdikæden klimaregningen lander. CBAM omfatter i dag især råvarer og mindre forarbejdede materialer. Hvis en producent uden for EU kan bearbejde stål eller aluminium lidt mere og dermed sælge en vare uden tilsvarende CO₂-omkostning, kan produktionen flytte ud af EU uden at verdens udledning falder.\n\nAftalen skal begrænse den mulighed. Flere varer med et betydeligt indhold af stål og aluminium skal omfattes, så mindre forarbejdning eller samling ikke bliver en vej uden om ordningen. Derudover får Kommissionen stærkere muligheder for at bekæmpe omgåelse.\n\nFor markedet for europæiske industriaktier er mekanismen konkret: Når konkurrerende import møder en mere sammenlignelig CO₂-regning, kan det forbedre europæiske producenters mulighed for at fastholde priser og indtjening. Omvendt kan virksomheder, som bruger de omfattede importerede komponenter, få højere omkostninger. Effekten afhænger af leverandørernes udledninger, de endelige regler og muligheden for at sende regningen videre til kunderne.\n\nTesen er derfor, at aftalen kan ændre den relative værdiansættelse inden for industrien. En producent, der konkurrerer med CO₂-tung import, og en virksomhed, der køber den samme import som input, har ikke nødvendigvis samme interesse. Det er en analyse af fremtidige indtjeningsvilkår, ikke dokumentation for en kursreaktion i dag.\n\nDer er også en indbygget modvægt. Aftalen åbner mulighed for midlertidige undtagelser ved alvorlige, uforudsete forhold med stor skade på EU's indre marked og ved vedvarende prisstigninger i EU. Beskyttelsen af producenterne er dermed ikke ubetinget.\n\nDen fulde juridiske tekst og vareliste er endnu ikke offentliggjort i færdig form. Netop varelisten bliver afgørende for at skelne mellem selskaber, der kan få bedre konkurrencevilkår, og selskaber, der risikerer dyrere indkøb. Først derefter kan konsekvenserne for de enkelte virksomheders marginer vurderes mere præcist.\n\nArkivfoto: Stålværkets anlæg til iltbaseret stålproduktion i Scunthorpe, marts 2014.",
+    "unresolved_claims": []
+  },
+  "editorial": {
+    "status": "passed",
+    "story_key": "eu-cbam-downstream-417-agreement-december-2026",
+    "new_development": "En ny foreløbig aftale offentliggjort 1. december udvider CBAM til 417 forarbejdede varekategorier fra 2028; begivenheden er ikke dækket i de seneste 30 dages opslag.",
+    "mechanism": "En CO₂-regning på flere importerede stål- og aluminiumsholdige varer kan ændre konkurrencepriser og fordele indtjening mellem producenter og virksomheder, der køber komponenterne.",
+    "reader_relevance": "For europæiske industriaktier påvirker mulige ændringer i importkonkurrence og inputomkostninger de fremtidige marginer og den relative værdiansættelse; der påstås ingen observeret dagskursreaktion.",
+    "image_relevance": "Det sete CC0-arkivfoto viser det konkrete stålproduktionsanlæg i Scunthorpe og gør den berørte produktionsproces synlig; teksten angiver marts 2014 og hævder ikke, at anlægget viser dagens begivenhed.",
+    "photo_file": "File:BOS Plant (Scunthorpe Steelworks).jpg"
+  },
+  "cover_title": "EU vil lukke CO₂-smuthul for 417 varer",
+  "cover_subtitle": "Foreløbig aftale ændrer industriens mulige omkostninger"
+}
